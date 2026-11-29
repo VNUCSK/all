@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VNU CSK – Truy cập nhanh</title>
+<link rel="icon" href="CSK.png">
+<style>
+  :root {
+    --bg: #f3f7fb;
+    --surface: #ffffff;
+    --ink: #12304a;
+    --muted: #4d6478;
+    --line: #d5e1ec;
+    --blue: #0e6bb3;
+    --yellow: #ffc928;
+    --shadow: rgba(14, 107, 179, .14);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c1a27;
+      --surface: #14283a;
+      --ink: #eaf2f9;
+      --muted: #a7bccd;
+      --line: #25405a;
+      --blue: #6db4ee;
+      --shadow: rgba(0, 0, 0, .4);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 48px;
+  }
+  header {
+    width: 100%;
+    max-width: 960px;
+    padding: 48px 0 32px;
+    text-align: center;
+  }
+  header img { width: 72px; height: 72px; }
+  h1 {
+    margin: 16px 0 8px;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -.01em;
+  }
+  header p { margin: 0; color: var(--muted); font-size: 1.05rem; }
+  .bar {
+    width: 64px; height: 4px; border-radius: 2px;
+    background: var(--yellow);
+    margin: 20px auto 0;
+  }
+  main {
+    width: 100%;
+    max-width: 960px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+  }
+  .tile {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px 20px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 6px 18px var(--shadow);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .tile:hover, .tile:focus-within {
+    transform: translateY(-4px);
+    border-color: var(--blue);
+    box-shadow: 0 12px 26px var(--shadow);
+  }
+  .logo {
+    display: grid; place-items: center;
+    width: 148px; height: 148px;
+    border-radius: 50%;
+    background: #fff;
+    overflow: hidden;
+  }
+  .logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .url {
+    max-width: 100%;
+    color: var(--blue);
+    font-size: .95rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    border-bottom: 1px solid transparent;
+  }
+  .url:hover { border-bottom-color: currentColor; }
+  a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; border-radius: 8px; }
+  .logo:focus-visible { border-radius: 50%; }
+  @media (prefers-reduced-motion: reduce) {
+    .tile { transition: none; }
+    .tile:hover, .tile:focus-within { transform: none; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <img src="CSK.png" alt="Logo VNU CSK">
+    <h1>VNU CSK – Truy cập nhanh</h1>
+    <p>Bấm vào logo hoặc đường dẫn để mở trang web.</p>
+    <div class="bar"></div>
+  </header>
+
+  <main>
+    <div class="tile">
+      <a class="logo" href="https://kpicsk.io.vn/" target="_blank" rel="noopener" aria-label="Mở kpicsk.io.vn">
+        <img src="CSK.png" alt="Logo kpicsk.io.vn">
+      </a>
+      <a class="url" href="https://kpicsk.io.vn/" target="_blank" rel="noopener">https://kpicsk.io.vn/</a>
+    </div>
+
+    <div class="tile">
+      <a class="logo" href="https://vnucsk.github.io/mail/" target="_blank" rel="noopener" aria-label="Mở vnucsk.github.io/mail">
+        <img src="Mail.png" alt="Logo Mail">
+      </a>
+      <a class="url" href="https://vnucsk.github.io/mail/" target="_blank" rel="noopener">https://vnucsk.github.io/mail/</a>
+    </div>
+
+    <div class="tile">
+      <a class="logo" href="https://vnucsk.github.io/qr/" target="_blank" rel="noopener" aria-label="Mở vnucsk.github.io/qr">
+        <img src="QR.png" alt="Logo QR">
+      </a>
+      <a class="url" href="https://vnucsk.github.io/qr/" target="_blank" rel="noopener">https://vnucsk.github.io/qr/</a>
+    </div>
+
+    <div class="tile">
+      <a class="logo" href="https://uomtaovnu.io.vn/" target="_blank" rel="noopener" aria-label="Mở uomtaovnu.io.vn">
+        <img src="VNU.png" alt="Logo ĐHQGHN">
+      </a>
+      <a class="url" href="https://uomtaovnu.io.vn/" target="_blank" rel="noopener">https://uomtaovnu.io.vn/</a>
+    </div>
+  </main>
+</body>
+</html>
