@@ -92,6 +92,15 @@
     overflow: hidden;
   }
   .logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .name {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    color: var(--ink);
+  }
+  .text { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 100%; }
   .url {
     max-width: 100%;
     color: var(--blue);
@@ -121,31 +130,43 @@
 
   <main>
     <div class="tile">
-      <a class="logo" href="https://kpicsk.io.vn/" target="_blank" rel="noopener" aria-label="Mở kpicsk.io.vn">
-        <img src="CSK.png" alt="Logo kpicsk.io.vn">
+      <a class="logo" href="https://kpicsk.io.vn/" target="_blank" rel="noopener" aria-label="Mở KPI CSK">
+        <img src="CSK.png" alt="Logo KPI CSK">
       </a>
-      <a class="url" href="https://kpicsk.io.vn/" target="_blank" rel="noopener">https://kpicsk.io.vn/</a>
+      <div class="text">
+        <h2 class="name">KPI CSK</h2>
+        <a class="url" href="https://kpicsk.io.vn/" target="_blank" rel="noopener">https://kpicsk.io.vn/</a>
+      </div>
     </div>
 
     <div class="tile">
-      <a class="logo" href="https://vnucsk.github.io/mail/" target="_blank" rel="noopener" aria-label="Mở vnucsk.github.io/mail">
-        <img src="Mail.png" alt="Logo Mail">
+      <a class="logo" href="https://vnucsk.github.io/mail/" target="_blank" rel="noopener" aria-label="Mở Mail Phòng KN&amp;ĐMST">
+        <img src="Mail.png" alt="Logo Mail Phòng KN&amp;ĐMST">
       </a>
-      <a class="url" href="https://vnucsk.github.io/mail/" target="_blank" rel="noopener">https://vnucsk.github.io/mail/</a>
+      <div class="text">
+        <h2 class="name">Mail Phòng KN&amp;ĐMST</h2>
+        <a class="url" href="https://vnucsk.github.io/mail/" target="_blank" rel="noopener">https://vnucsk.github.io/mail/</a>
+      </div>
     </div>
 
     <div class="tile">
-      <a class="logo" href="https://vnucsk.github.io/qr/" target="_blank" rel="noopener" aria-label="Mở vnucsk.github.io/qr">
-        <img src="QR.png" alt="Logo QR">
+      <a class="logo" href="https://vnucsk.github.io/qr/" target="_blank" rel="noopener" aria-label="Mở QR Phòng KN&amp;ĐMST">
+        <img src="QR.png" alt="Logo QR Phòng KN&amp;ĐMST">
       </a>
-      <a class="url" href="https://vnucsk.github.io/qr/" target="_blank" rel="noopener">https://vnucsk.github.io/qr/</a>
+      <div class="text">
+        <h2 class="name">QR Phòng KN&amp;ĐMST</h2>
+        <a class="url" href="https://vnucsk.github.io/qr/" target="_blank" rel="noopener">https://vnucsk.github.io/qr/</a>
+      </div>
     </div>
 
     <div class="tile">
-      <a class="logo" href="https://uomtaovnu.io.vn/" target="_blank" rel="noopener" aria-label="Mở uomtaovnu.io.vn">
-        <img src="VNU.png" alt="Logo ĐHQGHN">
+      <a class="logo" href="https://uomtaovnu.io.vn/" target="_blank" rel="noopener" aria-label="Mở Giới thiệu ươm tạo VNU">
+        <img src="VNU.png" alt="Logo Giới thiệu ươm tạo VNU">
       </a>
-      <a class="url" href="https://uomtaovnu.io.vn/" target="_blank" rel="noopener">https://uomtaovnu.io.vn/</a>
+      <div class="text">
+        <h2 class="name">Giới thiệu ươm tạo VNU</h2>
+        <a class="url" href="https://uomtaovnu.io.vn/" target="_blank" rel="noopener">https://uomtaovnu.io.vn/</a>
+      </div>
     </div>
   </main>
 </body>
